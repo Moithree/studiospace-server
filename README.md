@@ -1,0 +1,8 @@
+﻿# StudioSpace Server API
+
+Backend Express and MongoDB API for StudioSpace.
+
+## Setup
+1. Copy .env.example to .env and fill in environment variables.
+2. Install dependencies with npm install.
+3. Run the server with node index.js.
