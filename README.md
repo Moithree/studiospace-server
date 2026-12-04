@@ -16,3 +16,6 @@ Backend Express and MongoDB API for StudioSpace.
 - MONGODB_URI: MongoDB connection string
 - JWT_SECRET: Secret key for JWT signing
 - CLIENT_URL: Allowed frontend origin for CORS
+
+## Deployment Notes
+Set all required environment variables in your hosting dashboard before starting the server.
