@@ -10,3 +10,9 @@ Backend Express and MongoDB API for StudioSpace.
 - GET / : Server health check
 - Studios CRUD endpoints
 - Bookings creation with overlap validation and status updates
+
+## Environment Variables
+- PORT: Server port (default 5000)
+- MONGODB_URI: MongoDB connection string
+- JWT_SECRET: Secret key for JWT signing
+- CLIENT_URL: Allowed frontend origin for CORS
